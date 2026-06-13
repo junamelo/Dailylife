@@ -8,9 +8,10 @@ Application Flutter de suivi des activités quotidiennes.
 - Progression quotidienne avec pourcentage
 - Séries (streaks) par activité
 - Statistiques sur 7 jours
-- Gestion des activités (ajout, modification, suppression)
 - Mode sombre
 - Données stockées localement sur l'appareil
+- Gestion des activités (ajout, modification, suppression)
+
 
 ## Prérequis
 
@@ -58,6 +59,6 @@ lib/
 ## Prochaines étapes possibles
 
 - Notifications de rappel
-- Compteurs (ex. verres d'eau)
+- Compteurs 
 - Widget écran d'accueil
 - Export des données
